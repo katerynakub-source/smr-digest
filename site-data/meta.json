@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T07:11:45+00:00",
+ "generated_at": "2026-12-04T06:50:58+00:00",
  "ai": false,
  "model": "extractive",
  "translator": "argos ru-en (offline)",
- "articles": 170,
+ "articles": 183,
  "categories": [
   {
    "slug": "smr",
@@ -41,9 +41,9 @@
    "lang": "ru",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-03T07:11:32+00:00",
+   "last_fetch": "2026-12-04T06:50:44+00:00",
    "last_error": null,
-   "articles": 32
+   "articles": 39
   },
   {
    "slug": "ec-smr",
@@ -54,7 +54,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-03T07:11:32+00:00",
+   "last_fetch": "2026-12-04T06:50:44+00:00",
    "last_error": null,
    "articles": 5
   },
@@ -67,9 +67,9 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-03T07:11:31+00:00",
+   "last_fetch": "2026-12-04T06:50:44+00:00",
    "last_error": null,
-   "articles": 26
+   "articles": 27
   },
   {
    "slug": "nauka-rosatom",
@@ -80,9 +80,9 @@
    "lang": "ru",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-03T07:11:32+00:00",
+   "last_fetch": "2026-12-04T06:50:44+00:00",
    "last_error": null,
-   "articles": 12
+   "articles": 13
   },
   {
    "slug": "wna",
@@ -93,7 +93,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-03T07:11:32+00:00",
+   "last_fetch": "2026-12-04T06:50:44+00:00",
    "last_error": null,
    "articles": 12
   },
@@ -106,9 +106,9 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-03T07:11:32+00:00",
+   "last_fetch": "2026-12-04T06:50:44+00:00",
    "last_error": null,
-   "articles": 96
+   "articles": 101
   }
  ]
 }
