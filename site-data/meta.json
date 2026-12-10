@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T20:53:18+00:00",
+ "generated_at": "2026-12-10T10:23:25+00:00",
  "ai": false,
  "model": "extractive",
  "translator": "argos ru-en (offline)",
- "articles": 210,
+ "articles": 216,
  "categories": [
   {
    "slug": "smr",
@@ -41,9 +41,9 @@
    "lang": "ru",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-09T20:53:01+00:00",
-   "last_error": "Server disconnected without sending a response.",
-   "articles": 41
+   "last_fetch": "2026-12-10T10:23:12+00:00",
+   "last_error": null,
+   "articles": 51
   },
   {
    "slug": "ec-smr",
@@ -54,7 +54,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-09T20:53:00+00:00",
+   "last_fetch": "2026-12-10T10:23:12+00:00",
    "last_error": null,
    "articles": 5
   },
@@ -67,7 +67,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-09T20:53:00+00:00",
+   "last_fetch": "2026-12-10T10:23:11+00:00",
    "last_error": null,
    "articles": 30
   },
@@ -80,9 +80,9 @@
    "lang": "ru",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-09T20:53:09+00:00",
-   "last_error": "[Errno -3] Temporary failure in name resolution",
-   "articles": 7
+   "last_fetch": "2026-12-10T10:23:12+00:00",
+   "last_error": null,
+   "articles": 13
   },
   {
    "slug": "wna",
@@ -93,7 +93,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-09T20:53:00+00:00",
+   "last_fetch": "2026-12-10T10:23:12+00:00",
    "last_error": null,
    "articles": 13
   },
@@ -106,7 +106,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-09T20:53:01+00:00",
+   "last_fetch": "2026-12-10T10:23:12+00:00",
    "last_error": null,
    "articles": 119
   }
