@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T05:55:48+00:00",
+ "generated_at": "2026-12-16T17:11:56+00:00",
  "ai": false,
  "model": "extractive",
  "translator": "argos ru-en (offline)",
- "articles": 249,
+ "articles": 260,
  "categories": [
   {
    "slug": "smr",
@@ -41,9 +41,9 @@
    "lang": "ru",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-16T05:55:39+00:00",
+   "last_fetch": "2026-12-16T17:11:44+00:00",
    "last_error": null,
-   "articles": 66
+   "articles": 67
   },
   {
    "slug": "ec-smr",
@@ -54,7 +54,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-16T05:55:39+00:00",
+   "last_fetch": "2026-12-16T17:11:42+00:00",
    "last_error": null,
    "articles": 5
   },
@@ -67,9 +67,9 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-16T05:55:38+00:00",
+   "last_fetch": "2026-12-16T17:11:43+00:00",
    "last_error": null,
-   "articles": 35
+   "articles": 37
   },
   {
    "slug": "nauka-rosatom",
@@ -80,7 +80,7 @@
    "lang": "ru",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-16T05:55:39+00:00",
+   "last_fetch": "2026-12-16T17:11:43+00:00",
    "last_error": null,
    "articles": 13
   },
@@ -93,7 +93,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-16T05:55:39+00:00",
+   "last_fetch": "2026-12-16T17:11:43+00:00",
    "last_error": null,
    "articles": 14
   },
@@ -106,9 +106,9 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-16T05:55:39+00:00",
+   "last_fetch": "2026-12-16T17:11:43+00:00",
    "last_error": null,
-   "articles": 139
+   "articles": 142
   }
  ]
 }
