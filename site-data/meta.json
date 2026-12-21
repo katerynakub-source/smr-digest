@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T15:09:53+00:00",
+ "generated_at": "2026-12-21T23:00:15+00:00",
  "ai": false,
  "model": "extractive",
  "translator": "argos ru-en (offline)",
- "articles": 283,
+ "articles": 284,
  "categories": [
   {
    "slug": "smr",
@@ -41,7 +41,7 @@
    "lang": "ru",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-21T15:09:43+00:00",
+   "last_fetch": "2026-12-21T23:00:08+00:00",
    "last_error": null,
    "articles": 78
   },
@@ -54,7 +54,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-21T15:09:42+00:00",
+   "last_fetch": "2026-12-21T23:00:08+00:00",
    "last_error": null,
    "articles": 5
   },
@@ -67,7 +67,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-21T15:09:42+00:00",
+   "last_fetch": "2026-12-21T23:00:08+00:00",
    "last_error": null,
    "articles": 39
   },
@@ -80,7 +80,7 @@
    "lang": "ru",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-21T15:09:43+00:00",
+   "last_fetch": "2026-12-21T23:00:09+00:00",
    "last_error": null,
    "articles": 13
   },
@@ -93,7 +93,7 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-21T15:09:43+00:00",
+   "last_fetch": "2026-12-21T23:00:08+00:00",
    "last_error": null,
    "articles": 14
   },
@@ -106,9 +106,9 @@
    "lang": "en",
    "builtin": 1,
    "enabled": 1,
-   "last_fetch": "2026-12-21T15:09:43+00:00",
+   "last_fetch": "2026-12-21T23:00:08+00:00",
    "last_error": null,
-   "articles": 155
+   "articles": 157
   }
  ]
 }
